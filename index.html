@@ -826,36 +826,48 @@ tr:nth-child(even) td{background:#fafafa}
 
 <!-- ════ VIEW: COSTS & SCALE-UP ════ -->
 <div class="view" id="view-costs">
-  <div class="section-title">Country Cost Information &amp; Scale-Up Scenarios</div>
-  <p style="font-size:12px;color:#666;margin-bottom:20px;line-height:1.6">Unit costs and scale-up scenarios per country. All costs in US$ 2024.</p>
+  <div class="section-title">Country Cost Information</div>
+  <p style="font-size:12px;color:#666;margin-bottom:20px;line-height:1.6">Unit costs and scale-up options per country. All costs in US$.</p>
 
-  <!-- Five-country summary KPI boxes -->
-  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:24px">
-    <div style="background:#4a4b4f;border-radius:12px;padding:20px;text-align:center;color:white">
-      <div style="font-size:30px;font-weight:900">$110</div>
-      <div style="font-size:12px;font-weight:600;margin-top:4px">per sample</div>
-      <div style="font-size:11px;opacity:.7;margin-top:2px">Mozambique</div>
+  <!-- Five-country summary — comparative bar chart -->
+  <div class="card-white" style="margin-bottom:24px">
+    <h4 style="font-size:13px;font-weight:700;margin-bottom:18px;color:#1a1a2e">Cost per Sample by Country (US$)</h4>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;align-items:center;gap:14px">
+        <div style="width:160px;font-size:12px;font-weight:600;color:#1a1a2e;flex-shrink:0">🇲🇿 Mozambique</div>
+        <div style="flex:1;background:#f0f0f0;border-radius:6px;height:36px;position:relative;overflow:visible">
+          <div style="background:#4a4b4f;height:100%;border-radius:6px;width:75.9%"></div>
+          <span style="position:absolute;left:calc(75.9% + 8px);top:50%;transform:translateY(-50%);font-size:13px;font-weight:800;color:#1a1a2e">$110</span>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <div style="width:160px;font-size:12px;font-weight:600;color:#1a1a2e;flex-shrink:0">🇿🇦 South Africa</div>
+        <div style="flex:1;background:#f0f0f0;border-radius:6px;height:36px;position:relative;overflow:visible">
+          <div style="background:#4a4b4f;height:100%;border-radius:6px;width:68.3%"></div>
+          <span style="position:absolute;left:calc(68.3% + 8px);top:50%;transform:translateY(-50%);font-size:13px;font-weight:800;color:#1a1a2e">$99</span>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <div style="width:160px;font-size:12px;font-weight:600;color:#1a1a2e;flex-shrink:0">🇨🇩 DRC</div>
+        <div style="flex:1;background:#f0f0f0;border-radius:6px;height:36px;position:relative;overflow:visible">
+          <div style="background:#4a4b4f;height:100%;border-radius:6px;width:100%"></div>
+          <span style="position:absolute;left:calc(100% + 8px);top:50%;transform:translateY(-50%);font-size:13px;font-weight:800;color:#1a1a2e">$145</span>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <div style="width:160px;font-size:12px;font-weight:600;color:#888;flex-shrink:0">🇬🇭 Ghana</div>
+        <div style="flex:1;background:#f0f0f0;border-radius:6px;height:36px;position:relative;overflow:visible">
+          <span style="position:absolute;left:8px;top:50%;transform:translateY(-50%);font-size:11px;color:#aaa;font-style:italic">To be confirmed</span>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <div style="width:160px;font-size:12px;font-weight:600;color:#888;flex-shrink:0">🇳🇬 Nigeria</div>
+        <div style="flex:1;background:#f0f0f0;border-radius:6px;height:36px;position:relative;overflow:visible">
+          <span style="position:absolute;left:8px;top:50%;transform:translateY(-50%);font-size:11px;color:#aaa;font-style:italic">Interviews pending</span>
+        </div>
+      </div>
     </div>
-    <div style="background:#4a4b4f;border-radius:12px;padding:20px;text-align:center;color:white">
-      <div style="font-size:30px;font-weight:900">$99</div>
-      <div style="font-size:12px;font-weight:600;margin-top:4px">per sample</div>
-      <div style="font-size:11px;opacity:.7;margin-top:2px">South Africa</div>
-    </div>
-    <div style="background:#4a4b4f;border-radius:12px;padding:20px;text-align:center;color:white">
-      <div style="font-size:30px;font-weight:900">$145</div>
-      <div style="font-size:12px;font-weight:600;margin-top:4px">per sample</div>
-      <div style="font-size:11px;opacity:.7;margin-top:2px">DRC</div>
-    </div>
-    <div style="background:#4a4b4f;border-radius:12px;padding:20px;text-align:center;color:white;opacity:.7">
-      <div style="font-size:30px;font-weight:900">TBC</div>
-      <div style="font-size:12px;font-weight:600;margin-top:4px">per sample</div>
-      <div style="font-size:11px;opacity:.7;margin-top:2px">Ghana</div>
-    </div>
-    <div style="background:#4a4b4f;border-radius:12px;padding:20px;text-align:center;color:white;opacity:.7">
-      <div style="font-size:30px;font-weight:900">TBC</div>
-      <div style="font-size:12px;font-weight:600;margin-top:4px">per sample</div>
-      <div style="font-size:11px;opacity:.7;margin-top:2px">Nigeria</div>
-    </div>
+    <div style="margin-top:10px;font-size:10px;color:#aaa;border-top:1px solid #f0f0f0;padding-top:8px">Bar length scaled to maximum known cost ($145 DRC)</div>
   </div>
 
   <!-- Cross-country cost breakdown table -->
@@ -868,7 +880,8 @@ tr:nth-child(even) td{background:#fafafa}
           <tr><td>Staff salaries &amp; per diems</td><td>$35</td><td>$47</td><td>$80</td></tr>
           <tr><td>Reagents</td><td>$33</td><td>$17</td><td>$22</td></tr>
           <tr><td>Consumable supplies</td><td>$19</td><td>$5</td><td>$14</td></tr>
-          <tr><td>Transport</td><td>$6 (govt.)</td><td>$2 (govt.) / $14 (pvt.)</td><td>$3 (govt.) / $33 (pvt.)</td></tr>
+          <tr><td>Transport (government)</td><td>$6</td><td>$2</td><td>$3</td></tr>
+          <tr><td>Transport (private)</td><td>—</td><td>$14</td><td>$33</td></tr>
           <tr><td>Lab equipment / other</td><td>$7</td><td>$4</td><td>$5</td></tr>
           <tr><td>Utilities &amp; overheads</td><td>$10</td><td>$9</td><td>$13</td></tr>
           <tr class="total-row"><td>TOTAL</td><td>$110</td><td>$99</td><td>$145</td></tr>
@@ -896,69 +909,127 @@ tr:nth-child(even) td{background:#fafafa}
     <div class="cost-breakdown-grid">
       <div class="cost-panel">
         <h4>Cost Breakdown by Type — SA ($99/sample)</h4>
-        <div class="stacked-bar">
-          <div class="sb-seg sb-recurrent" style="width:86%">Direct recurrent $85</div>
-          <div class="sb-seg sb-capital" style="width:5%">$5</div>
-          <div class="sb-seg sb-indirect" style="width:9%">Ind $9</div>
+        <!-- Bar chart: no text labels inside segments -->
+        <div class="stacked-bar" id="sa-type-bar">
+          <div class="sb-seg sb-recurrent" style="width:86%"></div>
+          <div class="sb-seg sb-capital" style="width:5%"></div>
+          <div class="sb-seg sb-indirect" style="width:9%"></div>
         </div>
         <div class="stacked-legend">
-          <div class="sl-item"><div class="sl-dot" style="background:#e07b00"></div>Direct recurrent</div>
-          <div class="sl-item"><div class="sl-dot" style="background:#b91c1c"></div>Capital</div>
-          <div class="sl-item"><div class="sl-dot" style="background:#4a5568"></div>Indirect</div>
+          <div class="sl-item"><div class="sl-dot" style="background:#e07b00"></div>Direct recurrent ($85)</div>
+          <div class="sl-item"><div class="sl-dot" style="background:#b91c1c"></div>Capital ($5)</div>
+          <div class="sl-item"><div class="sl-dot" style="background:#4a5568"></div>Indirect ($9)</div>
         </div>
-        <div style="margin-top:16px">
-          <div style="font-size:11px;font-weight:700;color:#555;margin-bottom:10px;text-transform:uppercase;letter-spacing:.4px">Direct Costs by Activity</div>
+        <!-- Link indicator from bar to pie -->
+        <div style="margin-top:14px;display:flex;align-items:center;gap:8px">
+          <div style="flex:1;height:1px;background:linear-gradient(to right,#e07b00,#e07b00aa)"></div>
+          <div style="font-size:10px;color:#e07b00;font-weight:700;white-space:nowrap">Direct costs breakdown ↓</div>
+        </div>
+        <!-- Pie chart: corrected colours + percentage labels inside -->
+        <div style="margin-top:10px">
           <div class="pie-layout">
-            <svg width="120" height="120" viewBox="0 0 32 32"><circle r="16" cx="16" cy="16" fill="#e07b00"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#c0392b" stroke-width="32" stroke-dasharray="5.3 95.2" stroke-dashoffset="0" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#27ae60" stroke-width="32" stroke-dasharray="12.8 87.7" stroke-dashoffset="-5.3" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#7b3f00" stroke-width="32" stroke-dasharray="15.8 84.7" stroke-dashoffset="-18.2" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#5e35b1" stroke-width="32" stroke-dasharray="3.5 97.0" stroke-dashoffset="-97.0" transform="rotate(-90 16 16)"/><circle r="10" cx="16" cy="16" fill="white"/><text x="16" y="17" text-anchor="middle" font-size="3.5" fill="#1a1a2e" font-weight="bold">Direct</text></svg>
+            <svg width="130" height="130" viewBox="0 0 32 32">
+              <!-- Each segment drawn explicitly with correct proportions -->
+              <!-- Collection 5%: #e07b00, offset 0→5.03 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#e07b00" stroke-width="32" stroke-dasharray="5.03 95.5" stroke-dashoffset="0" transform="rotate(-90 16 16)"/>
+              <!-- Transport 13%: #c0392b, offset 5.03→18.10 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#c0392b" stroke-width="32" stroke-dasharray="13.07 87.46" stroke-dashoffset="-5.03" transform="rotate(-90 16 16)"/>
+              <!-- Processing 16%: #27ae60, offset 18.10→34.18 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#27ae60" stroke-width="32" stroke-dasharray="16.08 84.45" stroke-dashoffset="-18.10" transform="rotate(-90 16 16)"/>
+              <!-- Analysis 63%: #7b3f00 (brown), offset 34.18→97.51 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#7b3f00" stroke-width="32" stroke-dasharray="63.33 37.2" stroke-dashoffset="-34.18" transform="rotate(-90 16 16)"/>
+              <!-- Comms 4%: #5e35b1, offset 97.51→100.53 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#5e35b1" stroke-width="32" stroke-dasharray="3.02 97.51" stroke-dashoffset="-97.51" transform="rotate(-90 16 16)"/>
+              <!-- White centre hole -->
+              <circle r="10" cx="16" cy="16" fill="white"/>
+              <text x="16" y="16.5" text-anchor="middle" font-size="3" fill="#1a1a2e" font-weight="bold">Direct</text>
+              <text x="16" y="19.5" text-anchor="middle" font-size="2.5" fill="#555">costs</text>
+              <!-- Percentage labels in segments (r≈13 from centre) -->
+              <!-- Transport 13%: centre angle = -90 + (5+6.5)×3.6 = -48.6° -->
+              <text x="24.6" y="6.6" text-anchor="middle" font-size="2.2" fill="white" font-weight="bold">13%</text>
+              <!-- Processing 16%: centre angle = -90 + (18+8)×3.6 = 3.6° -->
+              <text x="28.8" y="17.2" text-anchor="middle" font-size="2.2" fill="white" font-weight="bold">16%</text>
+              <!-- Analysis 63%: centre angle = -90 + (34+31.5)×3.6 = 145.8° -->
+              <text x="5.3" y="23.7" text-anchor="middle" font-size="2.2" fill="white" font-weight="bold">63%</text>
+              <!-- Collection 5%: near top-right -->
+              <text x="19.0" y="3.8" text-anchor="middle" font-size="2.0" fill="white" font-weight="bold">5%</text>
+              <!-- Comms 4%: near top-left (wraps) -->
+              <text x="13.0" y="3.8" text-anchor="middle" font-size="2.0" fill="white" font-weight="bold">4%</text>
+            </svg>
             <div class="pie-legend">
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#e07b00"></div>Collection (5%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#c0392b"></div>Transport (13%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#27ae60"></div>Processing (16%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#e07b00"></div>Analysis (63%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#5e35b1"></div>Comms (4%)</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#e07b00"></div>Collection</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#c0392b"></div>Transport</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#27ae60"></div>Processing</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#7b3f00"></div>Analysis</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#5e35b1"></div>Comms</div>
             </div>
           </div>
         </div>
       </div>
       <div class="cost-panel">
         <h4>Cost Breakdown by Category — SA ($99/sample)</h4>
+        <!-- Bar chart: no text labels inside segments -->
         <div class="stacked-bar">
-          <div class="sb-seg" style="width:48%;background:#e07b00;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 4px">Staff $47</div>
-          <div class="sb-seg" style="width:17%;background:#c0392b;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 4px">Reag $17</div>
-          <div class="sb-seg" style="width:5%;background:#4a5568;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 1px">C</div>
-          <div class="sb-seg" style="width:14%;background:#1e3a5f;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 2px">Trans</div>
-          <div class="sb-seg" style="width:4%;background:#27ae60;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 1px">L</div>
-          <div class="sb-seg" style="width:9%;background:#5e35b1;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 2px">Ovhd</div>
+          <div class="sb-seg" style="width:48%;background:#e07b00"></div>
+          <div class="sb-seg" style="width:17%;background:#c0392b"></div>
+          <div class="sb-seg" style="width:5%;background:#4a5568"></div>
+          <div class="sb-seg" style="width:14%;background:#1e3a5f"></div>
+          <div class="sb-seg" style="width:4%;background:#27ae60"></div>
+          <div class="sb-seg" style="width:9%;background:#5e35b1"></div>
         </div>
         <div class="stacked-legend">
-          <div class="sl-item"><div class="sl-dot" style="background:#e07b00"></div>Staff &amp; per diems</div>
-          <div class="sl-item"><div class="sl-dot" style="background:#c0392b"></div>Reagents</div>
-          <div class="sl-item"><div class="sl-dot" style="background:#4a5568"></div>Consumables</div>
-          <div class="sl-item"><div class="sl-dot" style="background:#1e3a5f"></div>Transport</div>
-          <div class="sl-item"><div class="sl-dot" style="background:#27ae60"></div>Lab equip</div>
-          <div class="sl-item"><div class="sl-dot" style="background:#5e35b1"></div>Overheads &amp; utilities</div>
-        </div>
-        <div style="margin-top:16px">
-          <div style="font-size:11px;font-weight:700;color:#555;margin-bottom:10px;text-transform:uppercase;letter-spacing:.4px">Direct Costs by Activity</div>
-          <div class="pie-layout">
-            <svg width="120" height="120" viewBox="0 0 32 32"><circle r="16" cx="16" cy="16" fill="#e07b00"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#c0392b" stroke-width="32" stroke-dasharray="5.3 95.2" stroke-dashoffset="0" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#27ae60" stroke-width="32" stroke-dasharray="12.8 87.7" stroke-dashoffset="-5.3" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#7b3f00" stroke-width="32" stroke-dasharray="15.8 84.7" stroke-dashoffset="-18.2" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#5e35b1" stroke-width="32" stroke-dasharray="3.5 97.0" stroke-dashoffset="-97.0" transform="rotate(-90 16 16)"/><circle r="10" cx="16" cy="16" fill="white"/><text x="16" y="17" text-anchor="middle" font-size="3.5" fill="#1a1a2e" font-weight="bold">Direct</text></svg>
-            <div class="pie-legend">
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#e07b00"></div>Collection (5%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#c0392b"></div>Transport (13%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#27ae60"></div>Processing (16%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#e07b00" style="background:linear-gradient(#e07b00,#5e35b1)"></div>Analysis (63%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#5e35b1"></div>Comms (4%)</div>
-            </div>
-          </div>
+          <div class="sl-item"><div class="sl-dot" style="background:#e07b00"></div>Staff &amp; per diems ($47)</div>
+          <div class="sl-item"><div class="sl-dot" style="background:#c0392b"></div>Reagents ($17)</div>
+          <div class="sl-item"><div class="sl-dot" style="background:#4a5568"></div>Consumables ($5)</div>
+          <div class="sl-item"><div class="sl-dot" style="background:#1e3a5f"></div>Transport ($2 govt / $14 pvt)</div>
+          <div class="sl-item"><div class="sl-dot" style="background:#27ae60"></div>Lab equip ($4)</div>
+          <div class="sl-item"><div class="sl-dot" style="background:#5e35b1"></div>Overheads &amp; utilities ($9)</div>
         </div>
       </div>
     </div>
     <div class="card-white">
-      <h4 style="font-size:13px;font-weight:700;margin-bottom:14px">Scale-Up Scenarios</h4>
-      <div class="scenario-grid">
-        <div class="scenario-card base"><h5>🔷 Base — Current</h5><div class="scen-row"><span class="scen-key">Sites</span><span class="scen-val">30–40 (6 SAMRC labs)</span></div><div class="scen-row"><span class="scen-key">$/sample</span><span class="scen-val">$99 avg</span></div><div class="scen-row"><span class="scen-key">Coverage</span><span class="scen-val">~30–40% urban</span></div><div class="scen-note">Gates, US CDC, Pandemic Fund.</div></div>
-        <div class="scenario-card mid"><h5>🟠 Mid — +3 sites/region + measles</h5><div class="scen-row"><span class="scen-key">Sites</span><span class="scen-val">~45 sites (+15 new)</span></div><div class="scen-row"><span class="scen-key">Pathogens</span><span class="scen-val">Add measles to routine</span></div><div class="scen-row"><span class="scen-key">$/sample</span><span class="scen-val">~$90–95 (scale effects)</span></div><div class="scen-note">Standardise protocols; extend to peri-urban. Pandemic Fund 3A to support.</div></div>
-        <div class="scenario-card high"><h5>🔴 High — 9 sites, 3 methods/site</h5><div class="scen-row"><span class="scen-key">Sites</span><span class="scen-val">9 strategic sites (metro hubs)</span></div><div class="scen-row"><span class="scen-key">Methods</span><span class="scen-val">3 methods per site</span></div><div class="scen-row"><span class="scen-key">Coverage</span><span class="scen-val">&gt;60% nationally</span></div><div class="scen-note">Deep multi-pathogen hub model; requires national policy mandate and NDoH budget line.</div></div>
+      <h4 style="font-size:13px;font-weight:700;margin-bottom:16px">South Africa — Scale-Up Comparison</h4>
+      <!-- Comparative bar chart for scale-up options -->
+      <div style="display:flex;flex-direction:column;gap:0;margin-bottom:16px">
+        <!-- Header row -->
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;padding:0 0 6px;border-bottom:1px solid #e8e8e8;margin-bottom:8px">
+          <div style="font-size:10px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.4px"></div>
+          <div style="font-size:10px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.4px">Sites</div>
+          <div style="font-size:10px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.4px">$/sample</div>
+          <div style="font-size:10px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.4px">Coverage</div>
+        </div>
+        <!-- Base row -->
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #f5f5f5">
+          <div style="font-size:11px;font-weight:800;color:#0077b6">🔷 Base</div>
+          <div style="background:#f0f0f0;border-radius:4px;height:22px;position:relative">
+            <div style="background:#0077b6;height:100%;border-radius:4px;width:62.5%"></div>
+          </div>
+          <div style="font-size:11px;font-weight:700;color:#1a1a2e">$99</div>
+          <div style="font-size:11px;color:#555">~30–40% urban</div>
+        </div>
+        <!-- Mid row -->
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #f5f5f5">
+          <div style="font-size:11px;font-weight:800;color:#e07b00">🟠 Mid</div>
+          <div style="background:#f0f0f0;border-radius:4px;height:22px;position:relative">
+            <div style="background:#e07b00;height:100%;border-radius:4px;width:79%"></div>
+          </div>
+          <div style="font-size:11px;font-weight:700;color:#1a1a2e">~$92</div>
+          <div style="font-size:11px;color:#555">peri-urban</div>
+        </div>
+        <!-- High row -->
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;align-items:center;padding:8px 0">
+          <div style="font-size:11px;font-weight:800;color:#b91c1c">🔴 High</div>
+          <div style="background:#f0f0f0;border-radius:4px;height:22px;position:relative">
+            <div style="background:#b91c1c;height:100%;border-radius:4px;width:15.9%"></div>
+          </div>
+          <div style="font-size:11px;font-weight:700;color:#1a1a2e">TBC</div>
+          <div style="font-size:11px;color:#555">&gt;60% national</div>
+        </div>
+      </div>
+      <div style="font-size:10px;color:#aaa;line-height:1.6;border-top:1px solid #f0f0f0;padding-top:10px">
+        <strong style="color:#0077b6">Base:</strong> 30–40 sites, 6 SAMRC labs. Gates / US CDC / Pandemic Fund. &nbsp;|&nbsp;
+        <strong style="color:#e07b00">Mid:</strong> ~45 sites (+15), add measles; Pandemic Fund 3A. &nbsp;|&nbsp;
+        <strong style="color:#b91c1c">High:</strong> 9 metro hub sites, 3 methods/site; requires NDoH budget line.
       </div>
     </div>
   </div>
@@ -975,9 +1046,9 @@ tr:nth-child(even) td{background:#fafafa}
       <div class="cost-panel">
         <h4>Cost Breakdown by Type — Mozambique ($110/sample)</h4>
         <div class="stacked-bar">
-          <div class="sb-seg sb-recurrent" style="width:82%">Direct recurrent $90</div>
-          <div class="sb-seg sb-capital" style="width:9%">Cap $10</div>
-          <div class="sb-seg sb-indirect" style="width:9%">Ind $10</div>
+          <div class="sb-seg sb-recurrent" style="width:82%"></div>
+          <div class="sb-seg sb-capital" style="width:9%"></div>
+          <div class="sb-seg sb-indirect" style="width:9%"></div>
         </div>
         <div class="stacked-legend">
           <div class="sl-item"><div class="sl-dot" style="background:#e07b00"></div>Direct recurrent</div>
@@ -987,12 +1058,12 @@ tr:nth-child(even) td{background:#fafafa}
         <div style="margin-top:16px">
           <div style="font-size:11px;font-weight:700;color:#555;margin-bottom:8px;text-transform:uppercase;letter-spacing:.4px">By category</div>
           <div class="stacked-bar">
-            <div class="sb-seg" style="width:32%;background:#e07b00;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 4px">Staff $35</div>
-            <div class="sb-seg" style="width:30%;background:#c0392b;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 4px">Reag $33</div>
-            <div class="sb-seg" style="width:17%;background:#4a5568;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 2px">Con $19</div>
-            <div class="sb-seg" style="width:6%;background:#1e3a5f;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 1px">T</div>
-            <div class="sb-seg" style="width:6%;background:#27ae60;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 1px">L</div>
-            <div class="sb-seg" style="width:9%;background:#5e35b1;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 2px">Ovhd</div>
+            <div class="sb-seg" style="width:32%;background:#e07b00"></div>
+            <div class="sb-seg" style="width:30%;background:#c0392b"></div>
+            <div class="sb-seg" style="width:17%;background:#4a5568"></div>
+            <div class="sb-seg" style="width:6%;background:#1e3a5f"></div>
+            <div class="sb-seg" style="width:6%;background:#27ae60"></div>
+            <div class="sb-seg" style="width:9%;background:#5e35b1"></div>
           </div>
           <div class="stacked-legend" style="margin-top:8px">
             <div class="sl-item"><div class="sl-dot" style="background:#e07b00"></div>Staff &amp; per diems</div>
@@ -1008,13 +1079,35 @@ tr:nth-child(even) td{background:#fafafa}
         <h4>Direct Costs by Activity — Mozambique ($110/sample)</h4>
         <div style="margin-top:4px">
           <div class="pie-layout">
-            <svg width="120" height="120" viewBox="0 0 32 32"><circle r="16" cx="16" cy="16" fill="#e07b00"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#c0392b" stroke-width="32" stroke-dasharray="0.0 100.5" stroke-dashoffset="-16.8" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#27ae60" stroke-width="32" stroke-dasharray="29.3 71.2" stroke-dashoffset="-16.8" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#7b3f00" stroke-width="32" stroke-dasharray="46.3 54.2" stroke-dashoffset="-46.2" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#5e35b1" stroke-width="32" stroke-dasharray="8.0 92.5" stroke-dashoffset="-92.5" transform="rotate(-90 16 16)"/><circle r="10" cx="16" cy="16" fill="white"/><text x="16" y="17" text-anchor="middle" font-size="3.5" fill="#1a1a2e" font-weight="bold">Direct</text></svg>
+            <svg width="130" height="130" viewBox="0 0 32 32">
+              <!-- Collection 17%: #e07b00, 0→17.09 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#e07b00" stroke-width="32" stroke-dasharray="17.09 83.44" stroke-dashoffset="0" transform="rotate(-90 16 16)"/>
+              <!-- Transport 0%: skip -->
+              <!-- Processing 29%: #27ae60, 17.09→46.24 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#27ae60" stroke-width="32" stroke-dasharray="29.15 71.38" stroke-dashoffset="-17.09" transform="rotate(-90 16 16)"/>
+              <!-- Analysis 46%: #7b3f00, 46.24→92.48 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#7b3f00" stroke-width="32" stroke-dasharray="46.24 54.29" stroke-dashoffset="-46.24" transform="rotate(-90 16 16)"/>
+              <!-- Comms 8%: #5e35b1, 92.48→100.52 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#5e35b1" stroke-width="32" stroke-dasharray="8.04 92.49" stroke-dashoffset="-92.48" transform="rotate(-90 16 16)"/>
+              <circle r="10" cx="16" cy="16" fill="white"/>
+              <text x="16" y="16.5" text-anchor="middle" font-size="3" fill="#1a1a2e" font-weight="bold">Direct</text>
+              <text x="16" y="19.5" text-anchor="middle" font-size="2.5" fill="#555">costs</text>
+              <!-- % labels: r=13 from centre -->
+              <!-- Collection 17%: centre at 8.5% = 30.6° → -59.4° -->
+              <text x="22.6" y="5.3" text-anchor="middle" font-size="2.2" fill="white" font-weight="bold">17%</text>
+              <!-- Processing 29%: centre at 31.5% = 113.4° → 23.4° -->
+              <text x="27.9" y="21.7" text-anchor="middle" font-size="2.2" fill="white" font-weight="bold">29%</text>
+              <!-- Analysis 46%: centre at 69% = 248.4° → 158.4° -->
+              <text x="3.9" y="21.2" text-anchor="middle" font-size="2.2" fill="white" font-weight="bold">46%</text>
+              <!-- Comms 8%: centre at 96.5% = 347.4° → 257.4° -->
+              <text x="13.2" y="3.8" text-anchor="middle" font-size="2.2" fill="white" font-weight="bold">8%</text>
+            </svg>
             <div class="pie-legend">
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#e07b00"></div>Collection (17%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#c0392b"></div>Transport (0% — free airline)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#27ae60"></div>Processing (29%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#7b3f00"></div>Analysis (46%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#5e35b1"></div>Comms (8%)</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#e07b00"></div>Collection</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#c0392b"></div>Transport (0% — free)</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#27ae60"></div>Processing</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#7b3f00"></div>Analysis</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#5e35b1"></div>Comms</div>
             </div>
           </div>
           <div style="margin-top:12px;font-size:11px;color:#555;line-height:1.8">
@@ -1028,11 +1121,43 @@ tr:nth-child(even) td{background:#fafafa}
       </div>
     </div>
     <div class="card-white">
-      <h4 style="font-size:13px;font-weight:700;margin-bottom:14px">Scale-Up Scenarios</h4>
-      <div class="scenario-grid">
-        <div class="scenario-card base"><h5>🔷 Base — Current</h5><div class="scen-row"><span class="scen-key">Sites</span><span class="scen-val">9–10 (4 provinces)</span></div><div class="scen-row"><span class="scen-key">Pathogens</span><span class="scen-val">4 surveyed, 1–2 integrated</span></div><div class="scen-row"><span class="scen-key">Coverage</span><span class="scen-val">~3% nationally</span></div><div class="scen-note">Maputo (active), Tete, Manica, Nampula (planned/orange).</div></div>
-        <div class="scenario-card mid"><h5>🟠 Mid — Add Flu A&amp;B + Rubella</h5><div class="scen-row"><span class="scen-key">Sites</span><span class="scen-val">All 38 current sites</span></div><div class="scen-row"><span class="scen-key">Pathogens added</span><span class="scen-val">Influenza A&amp;B + Rubella</span></div><div class="scen-row"><span class="scen-key">Coverage</span><span class="scen-val">~10–15%</span></div><div class="scen-note">Leverage existing INS network; formalise cholera integration with MoH.</div></div>
-        <div class="scenario-card high"><h5>🔴 High — Expand to 56 sites</h5><div class="scen-row"><span class="scen-key">Sites</span><span class="scen-val">56 sites (+2/province)</span></div><div class="scen-row"><span class="scen-key">Pathogens</span><span class="scen-val">5+ integrated</span></div><div class="scen-row"><span class="scen-key">Coverage</span><span class="scen-val">~25–30%</span></div><div class="scen-note">Requires national WES strategy, domestic polio testing accreditation, decentralised lab capacity in Sofala &amp; Nampula, stable FX access for reagents.</div></div>
+      <h4 style="font-size:13px;font-weight:700;margin-bottom:16px">Mozambique — Scale-Up Comparison</h4>
+      <div style="display:flex;flex-direction:column;gap:0;margin-bottom:16px">
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;padding:0 0 6px;border-bottom:1px solid #e8e8e8;margin-bottom:8px">
+          <div></div>
+          <div style="font-size:10px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.4px">Sites</div>
+          <div style="font-size:10px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.4px">$/sample</div>
+          <div style="font-size:10px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.4px">Coverage</div>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #f5f5f5">
+          <div style="font-size:11px;font-weight:800;color:#0077b6">🔷 Base</div>
+          <div style="background:#f0f0f0;border-radius:4px;height:22px;position:relative">
+            <div style="background:#0077b6;height:100%;border-radius:4px;width:17.9%"></div>
+          </div>
+          <div style="font-size:11px;font-weight:700;color:#1a1a2e">$110</div>
+          <div style="font-size:11px;color:#555">~3% nationally</div>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #f5f5f5">
+          <div style="font-size:11px;font-weight:800;color:#e07b00">🟠 Mid</div>
+          <div style="background:#f0f0f0;border-radius:4px;height:22px;position:relative">
+            <div style="background:#e07b00;height:100%;border-radius:4px;width:67.9%"></div>
+          </div>
+          <div style="font-size:11px;font-weight:700;color:#1a1a2e">~$105</div>
+          <div style="font-size:11px;color:#555">~10–15%</div>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;align-items:center;padding:8px 0">
+          <div style="font-size:11px;font-weight:800;color:#b91c1c">🔴 High</div>
+          <div style="background:#f0f0f0;border-radius:4px;height:22px;position:relative">
+            <div style="background:#b91c1c;height:100%;border-radius:4px;width:100%"></div>
+          </div>
+          <div style="font-size:11px;font-weight:700;color:#1a1a2e">~$100</div>
+          <div style="font-size:11px;color:#555">~25–30%</div>
+        </div>
+      </div>
+      <div style="font-size:10px;color:#aaa;line-height:1.6;border-top:1px solid #f0f0f0;padding-top:10px">
+        <strong style="color:#0077b6">Base:</strong> 9–10 sites (4 provinces); Maputo active, Tete/Manica/Nampula planned. &nbsp;|&nbsp;
+        <strong style="color:#e07b00">Mid:</strong> All 38 sites; add Flu A&amp;B + Rubella via INS network. &nbsp;|&nbsp;
+        <strong style="color:#b91c1c">High:</strong> 56 sites (+2/province); 5+ pathogens; requires national WES strategy.
       </div>
     </div>
   </div>
@@ -1049,12 +1174,12 @@ tr:nth-child(even) td{background:#fafafa}
       <div class="cost-panel">
         <h4>Cost Breakdown by Type — DRC ($145/sample)</h4>
         <div class="stacked-bar">
-          <div class="sb-seg" style="width:55%;background:#e07b00;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 4px">Staff $80</div>
-          <div class="sb-seg" style="width:15%;background:#c0392b;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 4px">Reag $22</div>
-          <div class="sb-seg" style="width:10%;background:#4a5568;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 2px">Con $14</div>
-          <div class="sb-seg" style="width:8%;background:#1e3a5f;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 2px">Tr $12</div>
-          <div class="sb-seg" style="width:3%;background:#27ae60;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 1px">L</div>
-          <div class="sb-seg" style="width:9%;background:#5e35b1;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:white;padding:0 2px">Util</div>
+          <div class="sb-seg" style="width:55%;background:#e07b00"></div>
+          <div class="sb-seg" style="width:15%;background:#c0392b"></div>
+          <div class="sb-seg" style="width:10%;background:#4a5568"></div>
+          <div class="sb-seg" style="width:8%;background:#1e3a5f"></div>
+          <div class="sb-seg" style="width:3%;background:#27ae60"></div>
+          <div class="sb-seg" style="width:9%;background:#5e35b1"></div>
         </div>
         <div class="stacked-legend">
           <div class="sl-item"><div class="sl-dot" style="background:#e07b00"></div>Staff &amp; per diems</div>
@@ -1069,13 +1194,38 @@ tr:nth-child(even) td{background:#fafafa}
         <h4>Direct Costs by Activity — DRC ($145/sample)</h4>
         <div style="margin-top:4px">
           <div class="pie-layout">
-            <svg width="120" height="120" viewBox="0 0 32 32"><circle r="16" cx="16" cy="16" fill="#e07b00"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#c0392b" stroke-width="32" stroke-dasharray="3.9 96.6" stroke-dashoffset="0" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#1e3a5f" stroke-width="32" stroke-dasharray="30.9 69.6" stroke-dashoffset="-3.9" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#27ae60" stroke-width="32" stroke-dasharray="17.7 82.8" stroke-dashoffset="-34.8" transform="rotate(-90 16 16)"/><circle r="16" cx="16" cy="16" fill="transparent" stroke="#5e35b1" stroke-width="32" stroke-dasharray="3.4 97.1" stroke-dashoffset="-97.1" transform="rotate(-90 16 16)"/><circle r="10" cx="16" cy="16" fill="white"/><text x="16" y="17" text-anchor="middle" font-size="3.5" fill="#1a1a2e" font-weight="bold">Direct</text></svg>
+            <svg width="130" height="130" viewBox="0 0 32 32">
+              <!-- Collection 4%: #e07b00, 0→4.02 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#e07b00" stroke-width="32" stroke-dasharray="4.02 96.51" stroke-dashoffset="0" transform="rotate(-90 16 16)"/>
+              <!-- Transport 31%: #c0392b, 4.02→35.18 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#c0392b" stroke-width="32" stroke-dasharray="31.16 69.37" stroke-dashoffset="-4.02" transform="rotate(-90 16 16)"/>
+              <!-- Processing 18%: #27ae60, 35.18→53.28 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#27ae60" stroke-width="32" stroke-dasharray="18.10 82.43" stroke-dashoffset="-35.18" transform="rotate(-90 16 16)"/>
+              <!-- Analysis 44%: #7b3f00, 53.28→97.51 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#7b3f00" stroke-width="32" stroke-dasharray="44.23 56.30" stroke-dashoffset="-53.28" transform="rotate(-90 16 16)"/>
+              <!-- Comms 3%: #5e35b1, 97.51→100.53 -->
+              <circle r="16" cx="16" cy="16" fill="transparent" stroke="#5e35b1" stroke-width="32" stroke-dasharray="3.02 97.51" stroke-dashoffset="-97.51" transform="rotate(-90 16 16)"/>
+              <circle r="10" cx="16" cy="16" fill="white"/>
+              <text x="16" y="16.5" text-anchor="middle" font-size="3" fill="#1a1a2e" font-weight="bold">Direct</text>
+              <text x="16" y="19.5" text-anchor="middle" font-size="2.5" fill="#555">costs</text>
+              <!-- % labels at r=13 -->
+              <!-- Collection 4%: centre at 2% = 7.2° → -82.8° -->
+              <text x="17.6" y="3.6" text-anchor="middle" font-size="2.0" fill="white" font-weight="bold">4%</text>
+              <!-- Transport 31%: centre at 19.5% = 70.2° → -19.8° -->
+              <text x="28.3" y="12.1" text-anchor="middle" font-size="2.2" fill="white" font-weight="bold">31%</text>
+              <!-- Processing 18%: centre at 44% = 158.4° → 68.4° -->
+              <text x="20.8" y="28.6" text-anchor="middle" font-size="2.2" fill="white" font-weight="bold">18%</text>
+              <!-- Analysis 44%: centre at 75.4% = 271.4° → 181.4° -->
+              <text x="3.1" y="16.5" text-anchor="middle" font-size="2.2" fill="white" font-weight="bold">44%</text>
+              <!-- Comms 3%: centre at 99% = 356.4° → 266.4° -->
+              <text x="15.2" y="3.6" text-anchor="middle" font-size="2.0" fill="white" font-weight="bold">3%</text>
+            </svg>
             <div class="pie-legend">
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#e07b00"></div>Collection (4%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#c0392b"></div>Transport (31%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#27ae60"></div>Processing (18%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#e07b00"></div>Analysis (44%)</div>
-              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#5e35b1"></div>Comms (3%)</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#e07b00"></div>Collection</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#c0392b"></div>Transport</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#27ae60"></div>Processing</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#7b3f00"></div>Analysis</div>
+              <div class="pie-leg-row"><div class="pie-leg-dot" style="background:#5e35b1"></div>Comms</div>
             </div>
           </div>
           <div style="margin-top:12px;font-size:11px;color:#555;line-height:1.8">
@@ -1089,11 +1239,43 @@ tr:nth-child(even) td{background:#fafafa}
       </div>
     </div>
     <div class="card-white">
-      <h4 style="font-size:13px;font-weight:700;margin-bottom:14px">Scale-Up Scenarios</h4>
-      <div class="scenario-grid">
-        <div class="scenario-card base"><h5>🔷 Base — Current</h5><div class="scen-row"><span class="scen-key">Sites</span><span class="scen-val">~20 (8 provinces)</span></div><div class="scen-row"><span class="scen-key">Pathogens</span><span class="scen-val">Polio integrated; Mpox/Cholera surveyed</span></div><div class="scen-row"><span class="scen-key">Coverage</span><span class="scen-val">~3% nationally</span></div><div class="scen-note">Polio funded by WHO/PEV. INRB multipathogen pilot via Gates/ODIN.</div></div>
-        <div class="scenario-card mid"><h5>🟠 Mid — Expand to 52 sites</h5><div class="scen-row"><span class="scen-key">Sites</span><span class="scen-val">52 sites (+2 per region)</span></div><div class="scen-row"><span class="scen-key">Pathogens</span><span class="scen-val">3 integrated (polio, Mpox, cholera)</span></div><div class="scen-row"><span class="scen-key">Coverage</span><span class="scen-val">~15%</span></div><div class="scen-note">Requires provincial lab concentration capacity to reduce sample shipping costs significantly.</div></div>
-        <div class="scenario-card high"><h5>🔴 High — Expand to 70 sites</h5><div class="scen-row"><span class="scen-key">Sites</span><span class="scen-val">70 sites (2× urban + ~10% unsewered)</span></div><div class="scen-row"><span class="scen-key">Pathogens</span><span class="scen-val">5 integrated (+ SARS-CoV-2, AMR)</span></div><div class="scen-row"><span class="scen-key">Coverage</span><span class="scen-val">~30%</span></div><div class="scen-note">Requires formal WES policy, inter-ministerial coordination (MoPH/MEDD), cost-effectiveness evidence, and co-financing from Ministry of Environment.</div></div>
+      <h4 style="font-size:13px;font-weight:700;margin-bottom:16px">DRC — Scale-Up Comparison</h4>
+      <div style="display:flex;flex-direction:column;gap:0;margin-bottom:16px">
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;padding:0 0 6px;border-bottom:1px solid #e8e8e8;margin-bottom:8px">
+          <div></div>
+          <div style="font-size:10px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.4px">Sites</div>
+          <div style="font-size:10px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.4px">$/sample</div>
+          <div style="font-size:10px;font-weight:700;color:#999;text-transform:uppercase;letter-spacing:.4px">Coverage</div>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #f5f5f5">
+          <div style="font-size:11px;font-weight:800;color:#0077b6">🔷 Base</div>
+          <div style="background:#f0f0f0;border-radius:4px;height:22px;position:relative">
+            <div style="background:#0077b6;height:100%;border-radius:4px;width:28.6%"></div>
+          </div>
+          <div style="font-size:11px;font-weight:700;color:#1a1a2e">$145</div>
+          <div style="font-size:11px;color:#555">~3% nationally</div>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #f5f5f5">
+          <div style="font-size:11px;font-weight:800;color:#e07b00">🟠 Mid</div>
+          <div style="background:#f0f0f0;border-radius:4px;height:22px;position:relative">
+            <div style="background:#e07b00;height:100%;border-radius:4px;width:74.3%"></div>
+          </div>
+          <div style="font-size:11px;font-weight:700;color:#1a1a2e">~$120</div>
+          <div style="font-size:11px;color:#555">~15%</div>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr 70px 80px;gap:8px;align-items:center;padding:8px 0">
+          <div style="font-size:11px;font-weight:800;color:#b91c1c">🔴 High</div>
+          <div style="background:#f0f0f0;border-radius:4px;height:22px;position:relative">
+            <div style="background:#b91c1c;height:100%;border-radius:4px;width:100%"></div>
+          </div>
+          <div style="font-size:11px;font-weight:700;color:#1a1a2e">~$105</div>
+          <div style="font-size:11px;color:#555">~30%</div>
+        </div>
+      </div>
+      <div style="font-size:10px;color:#aaa;line-height:1.6;border-top:1px solid #f0f0f0;padding-top:10px">
+        <strong style="color:#0077b6">Base:</strong> ~20 sites (8 provinces); Polio via WHO/PEV, INRB multipathogen pilot. &nbsp;|&nbsp;
+        <strong style="color:#e07b00">Mid:</strong> 52 sites (+2/region); 3 integrated pathogens; provincial lab hubs cut shipping. &nbsp;|&nbsp;
+        <strong style="color:#b91c1c">High:</strong> 70 sites; 5 integrated; requires WES policy &amp; inter-ministerial coordination.
       </div>
     </div>
   </div>
